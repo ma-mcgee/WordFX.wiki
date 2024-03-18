@@ -4,10 +4,11 @@ Effective and structured disambiguation to enhance sense-making through accurate
 
 WordFX functionality stems from two categorical data ranges with values 
 
-CIE = ContentIsExpressive = "wfx001", "wfx002",..., "wfx176"
+NLX = NaturalLanguageAnchor = "wfx001", "wfx002",..., "wfx176", 
+> where three digit number is assigned a default English language natural language value that can be modified or associated to reflect personal preferences, project piety, collaborations, or of course non-English expressions, preferences, piety, collaborations
 
-SIE = SystemIsExpressive = "wfxAA", where AA is a two letter combination from a predetermined set
-
+FX = FigurativeAnchor = "wfxAA", 
+> where AA is a two letter combination corresponding to a precise vertices or area in the complex systems figures on which WordFX is based
 
 
 
