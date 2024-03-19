@@ -106,21 +106,6 @@ default value = **commune**
 
 ## 01-12 numerical metalanguage
 
-wfx01, wfx02, wfx03, wfx04, wfx05, wfx06, wfx07, wfx08, wfx09, wfx10, wfx11, 
-
-### wfx12
-
-1	2	9			
-1	3	8			
-1	4	7			
-1	2	2	7		
-2	3	7			
-2	2	8			
-4	2	2	2	2	
-4	8				
-3	9				
-4	4	4			
-3	3	3	3		
-2	2	2	2	2	2
+wfx01, wfx02, wfx03, wfx04, wfx05, wfx06, wfx07, wfx08, wfx09, wfx10, wfx11, wfx12
 
 > example: default wfxBC [cyclic] represents through wfx08
