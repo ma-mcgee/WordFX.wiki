@@ -9,6 +9,7 @@ NLX = NaturalLanguageAnchor = "wfx001", "wfx002",..., "wfx176",
 
 MLX = MetaLanguageAnchor = "wfxA"... and "wfx01"...
 > where "A" is a letter A-H assigned a default English language natural language value expressive of various functions in the meta-language on which WordFX is based, and
+
 > where 01 is a number 01-12 expressive of various functions in the meta-language on which WordFX is based
 
 
