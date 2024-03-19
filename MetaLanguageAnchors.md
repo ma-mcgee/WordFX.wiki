@@ -72,13 +72,13 @@ default value = **respond**
 default value = **focus**
 
 ### wfxGH
-default values = **implicit**, **intension**
+default value = **implicit**
 
 ### wfxGI
 default value = **influence**
 
 ### wfxGJ
-default values = **explicit**, **extension**
+default value = **explicit**
 
 ## wfxII
 default value = **integrate**
