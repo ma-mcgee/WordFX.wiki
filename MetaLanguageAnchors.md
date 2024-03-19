@@ -1,83 +1,105 @@
 # MLA
 ## wfxAA
-default value = orientation
+default value = **orientation**
 
 ### wfxAB
-default value = iterative
+default value = **iterative**
 
 ### wfxAC
-default value = embedded
+default value = **embedded**
 
 ## wfxBB 
-default value = order
+default value = **order**
 
 ### wfxBC
-default value = cyclic
+default value = **cyclic**
 
 ### wfxBD
-default value = open
+default value = **open**
 
 ## wfxCC
-default value = behavior
+default value = **behavior**
 
 ### wfxCD 
-default value = ready
+default value = **ready**
 
 ### wfxCE
-default value = set
+default value = **set**
 
 ### wfxCF
-default value = go
+default value = **go**
 
 ## wfxDD
-default value = direction
+default value = **direction**
 
 ### wfxDE
-default value = interpret
+default value = **interpret**
 
 ### wfxDF
-default value = believe
+default value = **believe**
 
 ### wfxDG
-default value = route
+default value = **route**
 
 ## wfxEE
-default value = tension
+default value = **tension**
 
 ### wfxEF
-default value = novelty
+default value = **novelty**
 
 ### wfxEG
-default value = pattern
+default value = **pattern**
 
 ### wfxEH
-default value = balance
+default value = **balance**
 
 ## wfxFF
-default value = context
+default value = **context**
 
 ### wfxFG
-default value = reality
+default value = **exist**
 
 ### wfxFH
-default value = confide
+default value = **confide**
 
 ### wfxFI
-default value = connect
+default value = **connect**
 
 ### wfxFJ
-default value = respond
+default value = **respond**
 
 ## wfxGG
-default value = focus
+default value = **focus**
 
 ### wfxGH
-default value = 
+default values = **implicit**, **intension**
 
 ### wfxGI
-default value = influence
+default value = **influence**
 
 ### wfxGJ
-default value =
+default values = **explicit**, **extension**
 
-...
+## wfxII
+default value = **integrate**
+
+### wfxIJ
+default value = **boundless**
+
+### wfxIK
+default value = **timeline**
+
+### wfxIL
+default value = **vibe**
+
+### wfxIM
+default value = **distort**
+
+### wfxIN
+default value = **transform**
+
+### wfxIO
+default value = **capacitate**
+
+### wfxIP
+default value = **commune**
