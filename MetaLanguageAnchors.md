@@ -2,15 +2,21 @@
 ## wfxAA
 default value = orientation
 
-## wfxAB
+### wfxAB
 default value = iterative
 
-## wfxAC
+### wfxAC
 default value = embedded
 
 ## wfxBB 
 default value = cyclic order
 
+## wfxCC
+default value = open order
 
+## wfxDD
+default value = behavior
 
+## wfxBB 
+default value = cyclic order
 ...
