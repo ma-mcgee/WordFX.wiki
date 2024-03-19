@@ -105,5 +105,6 @@ default value = **capacitate**
 default value = **commune**
 
 ## 01-12 numerical metalanguage
+
 ### wfx01, wfx02, wfx03, wfx04, wfx05, wfx06, wfx07, wfx08, wfx09, wfx10, wfx11, wfx12
 > example: default wfxBC [cyclic] represents through wfx08
