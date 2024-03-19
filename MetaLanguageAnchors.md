@@ -56,6 +56,28 @@ default value = balance
 ## wfxFF
 default value = context
 
-### wfxEH
-default value = balance
+### wfxFG
+default value = reality
+
+### wfxFH
+default value = confide
+
+### wfxFI
+default value = connect
+
+### wfxFJ
+default value = respond
+
+## wfxGG
+default value = focus
+
+### wfxGH
+default value = 
+
+### wfxGI
+default value = influence
+
+### wfxGJ
+default value =
+
 ...
