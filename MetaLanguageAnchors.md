@@ -1,12 +1,12 @@
 # MLA
 ## wfxAA
-default value = **orientation**
+default value = **orient**
 
 ### wfxAB
-default value = **iterative**
+default value = **iterate**
 
 ### wfxAC
-default value = **embedded**
+default value = **embed**
 
 ## wfxBB 
 default value = **order**
