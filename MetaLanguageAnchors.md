@@ -15,7 +15,7 @@ default value = **order**
 default value = **cyclic**
 
 ### wfxBD
-default value = **open**
+default value = **open**, includes **linear** and **nonlinear**
 
 ## wfxCC
 default value = **behavior**
