@@ -90,7 +90,7 @@ default value = **boundless**
 default value = **timeline**
 
 ### wfxIL
-default value = **vibe**
+default value = **navigate**
 
 ### wfxIM
 default value = **distort**
