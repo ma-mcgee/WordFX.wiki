@@ -5,10 +5,11 @@ Effective and structured disambiguation to enhance sense-making through accurate
 WordFX functionality stems from two categorical data ranges with values 
 
 NLX = NaturalLanguageAnchor = "wfx001", "wfx002",..., "wfx176", 
-> where three digit number is assigned a default English language natural language value that can be modified or associated to reflect personal preferences, project piety, collaborations, or of course non-English expressions, preferences, piety, collaborations
+> where three digit number is assigned a default English language natural language value that can be variously associated to reflect personal preferences, project piety, collaborations, or of course non-English expressions, preferences, piety, collaborations
 
-FX = FigurativeAnchor = "wfxAA", 
-> where AA is a two letter combination corresponding to a precise vertices or area in the complex systems figures on which WordFX is based
+MLX = MetaLanguageAnchor = "wfxA"... and "wfx01"...
+> where "A" is a letter A-H assigned a default English language natural language value expressive of various functions in the meta-language on which WordFX is based, and
+> where 01 is a number 01-12 expressive of various functions in the meta-language on which WordFX is based
 
 
 
