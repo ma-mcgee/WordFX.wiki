@@ -21,5 +21,5 @@ NLX relates to MLX in that each NLX is assigned an MLX join type (MLX-JT).
 
 MLX lettered and numbered types are related. 
 * Each MLX lettered type is associated with specific numbered types. 
-* Representational correlations among numbering and the MLX expressive functions make possible meaningful and generalizable representational ontologies. 
+* Representational correlations among numbering and the MLX expressive functions make possible meaningful and generalizable representational ontologies that are interoperable. 
 
