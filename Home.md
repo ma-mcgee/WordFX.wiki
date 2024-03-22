@@ -15,7 +15,7 @@ MLX = MetaLanguageAnchor = "wfxAA"... and "wfx01"...
 
 NLX relates to MLX in that each NLX is assigned an MLX join type (MLX-JT). 
 
-* Joining MLX values makes possible the construction of meaningful and generalizable relational statements about NLX. 
+* Joining MLX values makes possible the construction of meaningful and generalizable representational statements about NLX. 
 * Values for MLX-JT are combinations of MLX values, such as AC-CC.
 * MLX-JT assigned each NLX is an unchanging characteristic key to WordFX as a sense-making resource.
 
