@@ -1,7 +1,8 @@
 # MLX
 
 When treated like NaturalLanguageAnchors (NLX), MetaLanguageAnchors (MLX) natural language default values function as special class of NLX.
-When combined (as binaries), the MLX lettering (eg AA-AC) identifies how NLX can be joined for meaningful representations.
+
+When combined (as binaries), MLX lettering (eg AA-CC would be read as "orient-behavior") identifies how each NLX value can be joined with others to find meaningful disambiguated representations. 
 
 ## wfxAA
 default value = **orient**
