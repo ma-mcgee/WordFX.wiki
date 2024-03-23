@@ -2,6 +2,8 @@
 
 Effective and structured disambiguation to enhance sense-making through accurate representations and in support of functions that synchronize human memory, attention and reasoning. Making generalizable, and thus interoperable, systems that rely on natural language for categorical functions. 
 
+### in progress... shifting platform for this explanation and workspace to Notion (which has excellent collaborative relational database tools)
+
 WordFX functionality stems from two categorical data ranges with values:
 
 NLX = NaturalLanguageAnchor = "wfx001", "wfx002",..., "wfx176", 
