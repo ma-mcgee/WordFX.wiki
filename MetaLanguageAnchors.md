@@ -92,22 +92,22 @@ default value = **integrate**
 default value = **boundless**
 
 ### wfxIK
-default value = **timeline**
+default value = **axis**
 
 ### wfxIL
-default value = **navigate**
+default value = **vibe**
 
 ### wfxIM
-default value = **distort**
+default value = **contraint**
 
 ### wfxIN
-default value = **transform**
+default value = **re-present**
 
 ### wfxIO
-default value = **capacitate**
+default value = **capacity**
 
 ### wfxIP
-default value = **commune**
+default value = **communion**
 
 ## 01-12 numerical metalanguage
 
