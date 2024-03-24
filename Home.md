@@ -2,7 +2,7 @@
 
 Effective and structured disambiguation to enhance sense-making through accurate representations and in support of functions that synchronize human memory, attention and reasoning. Making generalizable, and thus interoperable, systems that rely on natural language for categorical functions. 
 
-### Use this link to interact with [NLX and MLX value tables ](https://wordfx.org) 
+### Use this link to interact with [NLX and MLX value tables ](https://mamcgee.notion.site/WordFX-4cd027a42b1b44879dc4e92d47454203?pvs=4) 
 
 WordFX functionality stems from two categorical data ranges with values:
 
